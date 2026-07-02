@@ -1,4 +1,4 @@
-# m — pre-EOP Intel ME disable
+# m(efi) — pre-EOP Intel ME disable
 
 A tiny UEFI DXE driver (`m.efi`) that talks to the Intel CSME/ME **before
 End-of-POST**, while it still accepts a host disable, and asks it to switch
