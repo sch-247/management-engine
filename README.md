@@ -13,8 +13,12 @@ The ME only honours the disable *before* the firmware sends End-of-POST (EOP).
 > Research/educational tool for **your own hardware**. Disabling the ME can drop
 > audio devices and lengthen the next boot by minutes. Use only where authorised.
 
+<img width="743" height="237" alt="image" src="https://github.com/user-attachments/assets/8e36fee6-b0dd-4583-953d-ab9740158cca" />
+
 Target: Comet Lake / CSME 14.1, HECI1 at PCI `B0:D22:F0`, 64-bit BAR. Secure
 Boot off. UEFI boot only (CSM/legacy has no UEFI variables).
+
+<img width="1032" height="774" alt="image" src="https://github.com/user-attachments/assets/2f73fb27-9809-4bdb-8970-656a7a4f824a" />
 
 ## Build
 
@@ -64,7 +68,6 @@ driver does nothing until you arm it.
 | `m.inf`     | edk2 module (`BASE_NAME = m` → `m.efi`)           |
 | `m.dsc`     | edk2 platform for a standalone build             |
 | `mctl.c`    | Windows arm/disarm/status tool                   |
-| `build.bat` | builds `m.efi` and `mctl.exe`                     |
 
 NVRAM variables (vendor GUID `7f1e2d3c-4b5a-6978-8c9d-0e1f2a3b4c5d`):
 `Ctl` = arm switch (1 byte), `Log` = boot transcript.
