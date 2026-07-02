@@ -1,0 +1,33 @@
+## @file
+#  m - run inside the CSME pre-EOP window and ask the ME to disable itself.
+##
+
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = m
+  FILE_GUID      = D7E5B9A2-3C14-4E6F-9B2A-1F0E5C7A8D34
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+  ENTRY_POINT    = DriverMain
+
+[Sources]
+  m.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  UefiRuntimeServicesTableLib
+  BaseLib
+  BaseMemoryLib
+  PrintLib
+  IoLib
+  PciLib
+
+[Guids]
+  gEfiEventReadyToBootGuid
+
+[Depex]
+  TRUE
