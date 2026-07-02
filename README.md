@@ -18,20 +18,8 @@ Boot off. UEFI boot only (CSM/legacy has no UEFI variables).
 
 ## Build
 
-Everything (driver + tool) with one script:
-
 ```bat
-build.bat
-```
-
-It sources VS2026, builds `m.efi` via the edk2 tree, and compiles `mctl.exe`.
-Machine-specific paths (edk2 root, VS, NASM) are set at the top of `build.bat` —
-edit them if your layout differs. Outputs land next to the sources.
-
-Manual, if you prefer:
-
-```bat
-:: driver — from an edk2 workspace with the m/ folder inside it
+:: driver — from an edk2 workspace
 build -p m/m.dsc -a X64 -t VS2026 -b RELEASE
 :: tool — from a VS x64 dev prompt
 cl /nologo /W4 mctl.c /link advapi32.lib
